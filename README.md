@@ -1,8 +1,8 @@
 # LLM Guardrail Gateway
 
 <!-- Replace YOUR-USERNAME after pushing to GitHub -->
-![CI](https://github.com/YOUR-USERNAME/llm-guardrail-gateway/actions/workflows/ci.yml/badge.svg)
-![CD](https://github.com/YOUR-USERNAME/llm-guardrail-gateway/actions/workflows/cd.yml/badge.svg)
+![CI](https://github.com/anantj09/llm-guardrail-gateway/actions/workflows/ci.yml/badge.svg)
+![CD](https://github.com/anantj09/llm-guardrail-gateway/actions/workflows/cd.yml/badge.svg)
 
 A security proxy that sits between your applications and any LLM API. Every request passes through a configurable pipeline of guards that detect prompt injection, redact personal data and leaked credentials, and enforce business rules. Every response is checked again before it reaches the user. Everything is logged to an audit trail that never stores raw sensitive data.
 
@@ -265,4 +265,4 @@ class ProfanityGuard(BaseGuard):
 - Per-key rate limiting and token budgets with Redis.
 - Postgres audit store and OpenTelemetry tracing for multi-instance deployments.
 
-See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for design decisions and trade-offs, and [`docs/PROJECT_GUIDE.md`](docs/PROJECT_GUIDE.md) for a complete beginner-friendly walkthrough from setup to deployment.
+See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for design decisions and trade-offs.
